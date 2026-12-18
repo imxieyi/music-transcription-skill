@@ -2,6 +2,8 @@
 
 A Codex skill for turning recordings into editable scores and correcting them by ear. It guides an agent through short listening comparisons, from the first pickup to the last release.
 
+Listen to the [sample transcription in Vocal Scorebook](https://vocal-scorebook.zackary11.chatgpt.site) and compare it with the [original song on YouTube](https://www.youtube.com/watch?v=IqC7p9BsJJE).
+
 A singer can hold a vowel across a pitch change while the next word waits for the downbeat. If the score moves the word too soon, the line can start and end on time and still sound wrong. This skill helps locate that kind of error by comparing the recording, the written line and the sound the player produces.
 
 ## What you can ask for
