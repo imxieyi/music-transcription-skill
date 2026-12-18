@@ -1,0 +1,4 @@
+interface:
+  display_name: "Music Transcription"
+  short_description: "Transcribe recordings and refine editable scores by ear"
+  default_prompt: "Use $music-transcription to transcribe this recording into an editable score and check the playback against the source."

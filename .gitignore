@@ -1,0 +1,35 @@
+# Local editor and Python files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+
+# Local recordings, scores, lyrics and renders
+*.aif
+*.aiff
+*.flac
+*.m4a
+*.mp3
+*.ogg
+*.opus
+*.wav
+*.lrc
+*.mid
+*.midi
+*.musicxml
+*.mxl
+*.piano
+*.mscz
+
+# Local sample libraries and models
+*.sf2
+*.sf3
+*.vvm
+*.onnx
+*.safetensors
+*.mlmodel
+*.mlpackage/
+*.mlmodelc/
