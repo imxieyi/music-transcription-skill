@@ -51,6 +51,15 @@ For dropped sounds, register errors, pronunciation, phrase edits and decoder com
 - Put performance choices in the score. Never change global articulation, loudness or synthesis rules to repair a song. If playback support is needed, use an opt-in input and verify unmarked scores retain their sound. Preserve accepted phrase instructions when correcting nearby notes. When a phrase is regenerated, recheck its joins, pronunciation and level against the approved take.
 - Keep editable projects symbolic. Store notes, timing, expression, pronunciation, voice selection and supported synthesis instructions. Use shared playback assets and separate audio previews. Keep source and rendered audio outside the score unless an audio-inclusive project was requested.
 
+## Run independent listening rounds
+
+Review each song in multiple rounds before delivery. Keep a requested spot check within its agreed scope.
+
+1. **Start each round with fresh ears.** When delegation is available and permitted, assign a fresh subagent to each song or passage in each round. Give reviewers the source, current render, relevant solo parts, timing anchors and scope. Withhold earlier findings and proposed fixes until they have recorded their own observations. If working alone, make separate passes with earlier notes set aside and disclose that the review was solo.
+2. **Cover the scope every round.** Compare the source and current playback in short, overlapping passages as described above. Listen across handoffs, every repeat and the final decay. Vary the starting points between rounds so a pickup near a cut falls inside the next comparison. Have reviewers report what they heard, where it differs by time or measure and part, and any gaps or uncertainty.
+3. **Resolve findings by ear.** Replay each reported difference solo and in the mix. Check disagreements against the recording. Keep only supported edits, render the updated score and compare the change with the source and previous take across both joins.
+4. **Repeat after corrections.** Give the revised render to a fresh reviewer for another full pass over the affected song or requested passage. A targeted replay of a fix alone cannot close the review. Finish each song when multiple rounds are complete and a full round on its latest render finds no further corrections supported by listening. Report unresolved ambiguities or incomplete coverage.
+
 ## Verify the delivered result
 
 - Reopen the delivered file in the target player. Check the printed rhythm, lyrics, edits, playback from the beginning and after seeking, and export as applicable. Listen through the last release. Confirm the expected voices and patches load, the mix plays without clipping and the preview corresponds to that score.

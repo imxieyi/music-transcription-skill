@@ -9,7 +9,7 @@ A singer can hold a vowel across a pitch change while the next word waits for th
 ## What you can ask for
 
 - Transcribe a recording into separate instrumental and vocal parts, a lead sheet, MIDI or a playable reduction.
-- Review a score against a recording, including repeated passages, harmonies and transitions.
+- Review each song in [multiple independent listening rounds](skills/music-transcription/SKILL.md#run-independent-listening-rounds), comparing short, overlapping passages through the final decay.
 - Align sung syllables, written lyrics, pronunciation and Japanese furigana.
 - Refine playback while keeping performance choices in the editable score.
 
